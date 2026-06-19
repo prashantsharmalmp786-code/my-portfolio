@@ -2,15 +2,15 @@ export default function Skills() {
   const skillGroups = [
     {
       title: "Core Technologies",
-      skills: ["Python", "JavaScript", "HTML5", "CSS3", "SQL"]
+      skills: ["Python", "JavaScript", "HTML5", "CSS3"]
     },
     {
       title: "Web Development",
-      skills: ["React.js", "Next.js", "Tailwind CSS", "Node.js", "Django"]
+      skills: ["Frontend Development", "Responsive Design", "Web Animation"]
     },
     {
-      title: "Tools & Soft Skills",
-      skills: ["Git & GitHub", "VS Code", "Fast Learner", "Dependable Team Player", "Takes Initiative"]
+      title: "Soft Skills",
+      skills: ["Fast Learner", "Dependable Team Player", "Takes Initiative", "Problem Solving"]
     }
   ];
 
@@ -20,7 +20,7 @@ export default function Skills() {
       <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-black to-transparent pointer-events-none" />
       
       <div className="max-w-7xl mx-auto relative z-10">
-        <h2 className="text-4xl md:text-6xl font-bold text-white mb-16">Skills & Tools</h2>
+        <h2 className="text-4xl md:text-6xl font-bold text-white mb-16">Skills & Focus</h2>
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {skillGroups.map((group, idx) => (

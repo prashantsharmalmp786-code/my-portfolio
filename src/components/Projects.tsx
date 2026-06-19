@@ -1,37 +1,21 @@
 export default function Projects() {
   const projects = [
     { 
-      title: "Django E-Commerce Platform", 
-      category: "Full-Stack Web Dev", 
-      year: "2024",
-      description: "A complete e-commerce solution built to learn backend architecture and database management.",
-      achievements: ["Implemented secure user authentication", "Integrated mock payment gateway", "Designed responsive UI with Tailwind"],
-      tools: ["Python", "Django", "SQLite", "Tailwind CSS"]
-    },
-    { 
-      title: "Interactive Next.js Portfolio", 
+      title: "Interactive Developer Portfolio", 
       category: "Frontend Web Dev", 
       year: "2024",
-      description: "A premium Awwwards-style portfolio with scrollytelling and HTML5 canvas animations.",
-      achievements: ["Built scroll-linked image sequence", "Utilized Framer Motion for parallax", "Optimized performance and layout"],
-      tools: ["Next.js", "React", "Framer Motion", "Canvas"]
+      description: "A premium Awwwards-style portfolio featuring high-performance HTML5 canvas animations and scrollytelling. (This very website!)",
+      achievements: ["Built scroll-linked image sequence", "Utilized Framer Motion for parallax text animations", "Implemented fully responsive glassmorphism UI"],
+      tools: ["Next.js", "React", "Tailwind CSS", "Framer Motion"]
     },
     { 
-      title: "Python Data Visualizer", 
-      category: "Data Analysis", 
+      title: "More Projects Coming Soon...", 
+      category: "In Progress", 
       year: "2024",
-      description: "A script to parse complex CSV datasets and generate readable charts to identify trends.",
-      achievements: ["Handled 10k+ rows of data efficiently", "Generated dynamic graphs using Matplotlib", "Cleaned raw data automatically"],
-      tools: ["Python", "Pandas", "Matplotlib"]
-    },
-    { 
-      title: "University Task Manager", 
-      category: "Full-Stack Application", 
-      year: "2023",
-      description: "A productivity app to help BCA students track assignments, schedules, and deadlines.",
-      achievements: ["Created RESTful API endpoints", "Designed intuitive dashboard", "Deployed on Vercel/Render"],
-      tools: ["React", "Node.js", "Express", "MongoDB"]
-    },
+      description: "I am actively building new applications using Python and Web Development to solve real-world problems. Check back later to see my latest work!",
+      achievements: ["Currently exploring backend architectures", "Practicing logical problem-solving daily"],
+      tools: ["Python", "Web Development"]
+    }
   ];
 
   return (
@@ -40,7 +24,7 @@ export default function Projects() {
         <div className="mb-16">
           <h2 className="text-4xl md:text-6xl font-bold text-white mb-4">Case Studies</h2>
           <p className="text-white/60 text-lg md:text-xl max-w-2xl mb-8">
-            Applying my learning in Python and Web Development into practical, problem-solving applications. Here are my key projects.
+            Applying my learning in Python and Web Development into practical applications. Here is my recent work.
           </p>
           <div className="h-px w-full bg-white/10" />
         </div>
@@ -61,7 +45,7 @@ export default function Projects() {
                 <h3 className="text-3xl md:text-4xl font-bold text-white mb-4 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-white group-hover:to-white/50 transition-all duration-300">{project.title}</h3>
                 <p className="text-white/70 text-lg mb-6 leading-relaxed">{project.description}</p>
                 
-                <h4 className="text-white/90 font-semibold mb-3">Key Achievements:</h4>
+                <h4 className="text-white/90 font-semibold mb-3">Key Highlights:</h4>
                 <ul className="list-disc list-inside text-white/60 mb-8 space-y-2">
                   {project.achievements.map((ach, i) => (
                     <li key={i}>{ach}</li>
